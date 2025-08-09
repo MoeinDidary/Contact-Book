@@ -1,0 +1,44 @@
+.contact-list-page {
+    background-color: #2e2e3e;
+    padding: 30px;
+    border-radius: 10px;
+    color: #fff;
+    max-width: 800px;
+    margin: 40px auto;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
+}
+
+.contact-list-page h2 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #00d1b2;
+}
+
+.contact-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+.contact-table th,
+.contact-table td {
+    padding: 12px;
+    text-align: center;
+    border-bottom: 1px solid #444;
+}
+
+.contact-table th {
+    background-color: #1e1e2f;
+    color: #00d1b2;
+    font-weight: bold;
+}
+
+.contact-table tr:hover {
+    background-color: rgba(0, 209, 178, 0.1);
+}
+
+.empty-message {
+    text-align: center;
+    color: #bbb;
+    margin-top: 20px;
+}

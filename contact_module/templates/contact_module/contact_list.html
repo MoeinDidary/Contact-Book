@@ -1,0 +1,30 @@
+{% extends 'shared/base.html' %}
+
+{% block title %}Contact List{% endblock %}
+
+{% block content %}
+    <main class="contact-list-page">
+        <h2>📇 My Contact List</h2>
+
+        {% if contacts %}
+            <table class="contact-table">
+                <thead>
+                <tr>
+                    <th>Username</th>
+                    <th>Phone Number</th>
+                </tr>
+                </thead>
+                <tbody>
+                {% for contact in contacts %}
+                    <tr>
+                        <td>{{ contact.username }}</td>
+                        <td>{{ contact.phone }}</td>
+                    </tr>
+                {% endfor %}
+                </tbody>
+            </table>
+        {% else %}
+            <p class="empty-message">You Haven't Added Any Contacts Yet.</p>
+        {% endif %}
+    </main>
+{% endblock %}

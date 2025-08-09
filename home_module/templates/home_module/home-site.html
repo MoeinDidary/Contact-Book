@@ -1,0 +1,17 @@
+{% extends 'shared/base.html' %}
+
+{% block title %}
+    Contact Book | Home
+{% endblock %}
+
+{% block content %}
+    <main class="home">
+        <div class="home-content">
+            <h1>📖 Contact Book</h1>
+            <p>Simple and secure management of your personal contacts.</p>
+            <a href="{% url 'show_contact-list' %}" class="btn">View Contacts</a>
+            <a href="{% url 'show_contact_add' %}" class="btn">Add Contact</a>
+            <br>
+        </div>
+    </main>
+{% endblock %}

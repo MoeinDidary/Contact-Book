@@ -1,0 +1,56 @@
+.home {
+    flex: 1;
+    min-height: calc(100vh - 120px); /* برای پر کردن فضای صفحه بین هدر و فوتر */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 60px 20px;
+    background: linear-gradient(135deg, #1e1e2f, #2c3e50);
+    color: #ffffff;
+    font-family: "Vazirmatn", sans-serif;
+}
+
+.home-content {
+    text-align: center;
+    max-width: 700px;
+    padding: 40px;
+    background-color: rgba(255, 255, 255, 0.04);
+    border-radius: 16px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.3);
+    backdrop-filter: blur(5px);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.home-content h1 {
+    font-size: 42px;
+    font-weight: 800;
+    margin-bottom: 20px;
+    color: #00ffd5;
+}
+
+.home-content p {
+    font-size: 18px;
+    margin-bottom: 35px;
+    color: #cccccc;
+    line-height: 1.7;
+}
+
+.home-content .btn {
+    display: inline-block;
+    margin: 8px;
+    padding: 12px 28px;
+    background-color: #00d1b2;
+    color: #1e1e2f;
+    font-size: 16px;
+    font-weight: 600;
+    text-decoration: none;
+    border-radius: 10px;
+    box-shadow: 0 4px 14px rgba(0, 209, 178, 0.4);
+    transition: all 0.3s ease-in-out;
+}
+
+.home-content .btn:hover {
+    background-color: #00bfa6;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(0, 209, 178, 0.6);
+}

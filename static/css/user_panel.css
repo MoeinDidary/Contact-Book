@@ -1,0 +1,30 @@
+.user-info {
+    text-align: left;
+    background-color: #2e2e3e;
+    padding: 20px;
+    border-radius: 8px;
+    margin-top: 20px;
+    color: #ddd;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
+}
+
+.user-info p {
+    margin: 8px 0;
+}
+
+.panel-buttons {
+    margin-top: 20px;
+}
+
+.panel-buttons .btn {
+    margin: 10px;
+}
+
+.btn-danger {
+    background-color: #ff4d4d !important;
+    color: #fff !important;
+}
+
+.btn-danger:hover {
+    background-color: #e63939 !important;
+}

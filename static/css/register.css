@@ -1,0 +1,43 @@
+.form {
+    text-align: left;
+    margin-top: 20px;
+}
+
+.form label {
+    display: block;
+    margin-bottom: 6px;
+    font-weight: bold;
+    color: #ccc;
+}
+
+.form input {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border-radius: 6px;
+    border: none;
+    background-color: #2e2e3e;
+    color: white;
+    font-size: 15px;
+}
+
+.form input:focus {
+    outline: none;
+    background-color: #3c3c4f;
+}
+
+.form .btn {
+    background-color: #00d1b2;
+    color: #1e1e2f;
+    padding: 10px 20px;
+    border-radius: 8px;
+    font-weight: bold;
+    transition: 0.3s ease;
+    text-decoration: none;
+    border: none;
+    cursor: pointer;
+}
+
+.form .btn:hover {
+    background-color: #00bfa6;
+}

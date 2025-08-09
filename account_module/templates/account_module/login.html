@@ -1,0 +1,26 @@
+{% extends 'shared/base.html' %}
+
+{% block title %}
+    Contact Book | ورود
+{% endblock %}
+
+{% block content %}
+    <main class="home">
+        <div class="home-content">
+            <h1>🔑 Log In</h1>
+            <p>To Access Your Address Book, Log In To Your Account.</p>
+
+            <form method="POST" class="form">
+                {% csrf_token %}
+                {{ login_form }}
+
+                <button type="submit" class="btn">Log In</button>
+            </form>
+
+            <p style="margin-top: 20px;">
+                Don't Have Account?
+                <a href="{% url 'show_register' %}" class="btn">Registration</a>
+            </p>
+        </div>
+    </main>
+{% endblock %}

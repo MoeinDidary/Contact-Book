@@ -1,0 +1,14 @@
+{% extends 'shared/base.html' %}
+
+{% block title %}➕ Add Contact{% endblock %}
+
+{% block content %}
+    <main class="add-contact">
+        <h1>➕ Add Contact</h1>
+        <form method="post">
+            {% csrf_token %}
+            {{ contact_form }}
+            <button type="submit" class="btn">Registration</button>
+        </form>
+    </main>
+{% endblock %}
